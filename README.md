@@ -118,17 +118,10 @@ For detailed monthly plans, see **ROADMAP.md**.
 
 ```text
 AI-Cyber-Roadmap/
-
 ├── README.md
 ├── ROADMAP.md
 ├── RESOURCES.md
 ├── PROGRESS.md
-│
-├── months/
-│   ├── month01.md
-│   ├── month02.md
-│   ├── ...
-│   └── month12.md
 │
 ├── capstone/
 │   ├── overview.md
@@ -137,6 +130,8 @@ AI-Cyber-Roadmap/
 │   └── datasets.md
 │
 └── assets/
+
+
 ```
 
 ---

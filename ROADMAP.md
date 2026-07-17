@@ -1,450 +1,382 @@
-# AI × Cybersecurity Fast-Track Roadmap
+# 🗺️ AI × Cybersecurity Fast-Track Roadmap
 
-> Learn → Build → Repeat
+> Learn • Build • Repeat
 
-## Monthly Workflow
+This roadmap focuses on **building practical skills** through continuous projects rather than mastering theory first.
 
-```
-Theory (20%)
-      ↓
-Resources
-      ↓
-Tools
-      ↓
-Practice
-      ↓
-Capstone Feature
+---
+
+# Monthly Workflow
+
+```text
+📚 Theory
+     ↓
+📖 Resources
+     ↓
+🛠 Tools
+     ↓
+💻 Practice
+     ↓
+🚀 Capstone
 ```
 
 ---
 
-# Month 1 — Networking Fundamentals
+# Month 1 — Foundations
 
-## 🎯 Objectives
+## 🤖 AI / Data
 
-- Hiểu cách dữ liệu truyền trên mạng.
-- Biết bắt và phân tích gói tin.
+- Python
+- NumPy
+- Pandas
 
-### 📚 Theory
+## 🔐 Cybersecurity
 
 - TCP/IP
-- HTTP/HTTPS
+- HTTP / HTTPS
 - DNS
 - Ports
 
-### 📖 Resources
+## 💻 Software Engineering
 
-- Documentation
-- YouTube
+- Git
 - GitHub
-- Blog
+- Linux Basics
+- VS Code
 
-### 🛠 Tools
+## 🛠 Tools
 
 - Wireshark
+- Git
 
-### 💻 Practice
+## 🚀 Capstone
 
-- Capture packets
-- Filter HTTP traffic
-- Filter DNS traffic
-
-### 🚀 Capstone
-
-- Packet Analyzer
+- Packet Capture
 - DNS Parser
-
-### ✅ Checklist
-
-- [ ] Theory
-- [ ] Resources
-- [ ] Tool
-- [ ] Practice
-- [ ] Capstone
+- Export packets to CSV
 
 ---
 
-# Month 2 — Network Scanning
+# Month 2 — Programming & Networking
 
-## 🎯 Objectives
+## 🤖 AI / Data
 
-- Hiểu cách quét và khám phá mạng.
+- Data Cleaning
+- Feature Engineering
 
-### 📚 Theory
+## 🔐 Cybersecurity
 
-- IP
-- Subnet
-- Routing
-- ICMP
+- IP Addressing
+- Subnetting
+- Nmap
+- SSH
 
-### 📖 Resources
+## 💻 Software Engineering
 
-- Documentation
-- Blog
-- GitHub
+- OOP
+- Virtual Environment
+- Python Project Structure
 
-### 🛠 Tools
+## 🛠 Tools
 
 - Nmap
+- Jupyter Notebook
 
-### 💻 Practice
-
-- Host Discovery
-- Port Scan
-- Service Detection
-
-### 🚀 Capstone
+## 🚀 Capstone
 
 - Network Scanner
-
-### ✅ Checklist
-
-- [ ] Theory
-- [ ] Resources
-- [ ] Tool
-- [ ] Practice
-- [ ] Capstone
+- Device Discovery
 
 ---
 
-# Month 3 — Linux & Log Analysis
+# Month 3 — Operating Systems & Logs
 
-### 📚 Theory
+## 🤖 AI / Data
+
+- Logistic Regression
+- Model Evaluation
+
+## 🔐 Cybersecurity
 
 - Linux CLI
 - Bash
-- Permissions
 - System Logs
+- File Permissions
 
-### 📖 Resources
+## 💻 Software Engineering
 
-- Documentation
-- YouTube
-- Blog
+- SQL
+- SQLite
 
-### 🛠 Tools
+## 🛠 Tools
 
-- Linux
 - Bash
+- SQLite
 
-### 💻 Practice
-
-- Parse logs
-- Shell scripts
-
-### 🚀 Capstone
+## 🚀 Capstone
 
 - Log Parser
-
-### ✅ Checklist
-
-- [ ] Theory
-- [ ] Resources
-- [ ] Tool
-- [ ] Practice
-- [ ] Capstone
+- Login Monitor
 
 ---
 
-# Month 4 — Machine Learning Basics
+# Month 4 — Web & Machine Learning
 
-### 📚 Theory
+## 🤖 AI / Data
 
-- Classification
-- Logistic Regression
-- KNN
+- Decision Tree
+- Random Forest
 
-### 📖 Resources
+## 🔐 Cybersecurity
 
-- Documentation
-- Hands-on Tutorial
-
-### 🛠 Tools
-
-- Jupyter
-- Scikit-learn
-
-### 💻 Practice
-
-- Train classifier
-- Evaluate model
-
-### 🚀 Capstone
-
-- Login Failure Detector
-
-### ✅ Checklist
-
-- [ ] Theory
-- [ ] Resources
-- [ ] Tool
-- [ ] Practice
-- [ ] Capstone
-
----
-
-# Month 5 — Web Security
-
-### 📚 Theory
-
+- HTTP Requests
+- Cookies
+- Sessions
 - OWASP Top 10
-- SQL Injection
-- XSS
 
-### 📖 Resources
+## 💻 Software Engineering
 
-- OWASP
-- Blogs
+- REST API
+- FastAPI Basics
 
-### 🛠 Tools
+## 🛠 Tools
 
 - Burp Suite
-- DVWA
+- Postman
 
-### 💻 Practice
+## 🚀 Capstone
 
-- Exploit lab
-- Analyze requests
-
-### 🚀 Capstone
-
-- Web Vulnerability Scanner
-
-### ✅ Checklist
-
-- [ ] Theory
-- [ ] Resources
-- [ ] Tool
-- [ ] Practice
-- [ ] Capstone
+- Security REST API
+- Web Log Analyzer
 
 ---
 
-# Month 6 — Intrusion Detection
+# Month 5 — Detection
 
-### 📚 Theory
+## 🤖 AI / Data
 
 - Clustering
 - Isolation Forest
 - Anomaly Detection
 
-### 📖 Resources
+## 🔐 Cybersecurity
 
-- Documentation
-- Papers
+- SQL Injection
+- XSS
+- Brute Force
 
-### 🛠 Tools
+## 💻 Software Engineering
 
-- Scikit-learn
+- Docker
+- Environment Variables
 
-### 💻 Practice
+## 🛠 Tools
 
-- Detect abnormal traffic
+- Docker
+- DVWA
 
-### 🚀 Capstone
+## 🚀 Capstone
 
 - Intrusion Detection Engine
 
-### ✅ Checklist
-
-- [ ] Theory
-- [ ] Resources
-- [ ] Tool
-- [ ] Practice
-- [ ] Capstone
-
 ---
 
-# Month 7 — Malware Analysis
+# Month 6 — Visualization
 
-### 📚 Theory
+## 🤖 AI / Data
+
+- Data Visualization
+- Feature Importance
+
+## 🔐 Cybersecurity
 
 - Malware Basics
-- Static Analysis
+- Incident Response
 
-### 📖 Resources
+## 💻 Software Engineering
 
-- Documentation
-- Malware samples
+- Database Design
+- PostgreSQL
 
-### 🛠 Tools
+## 🛠 Tools
 
-- VirusTotal
-
-### 💻 Practice
-
-- Analyze samples
-
-### 🚀 Capstone
-
-- Malware Feature Extractor
-
-### ✅ Checklist
-
-- [ ] Theory
-- [ ] Resources
-- [ ] Tool
-- [ ] Practice
-- [ ] Capstone
-
----
-
-# Month 8 — Security Dashboard
-
-### 📚 Theory
-
-- REST API
-- Dashboard Design
-
-### 📖 Resources
-
-- FastAPI Docs
-- Streamlit Docs
-
-### 🛠 Tools
-
-- FastAPI
 - Streamlit
+- PostgreSQL
 
-### 💻 Practice
-
-- Build APIs
-- Visualize logs
-
-### 🚀 Capstone
+## 🚀 Capstone
 
 - Security Dashboard
 
-### ✅ Checklist
-
-- [ ] Theory
-- [ ] Resources
-- [ ] Tool
-- [ ] Practice
-- [ ] Capstone
-
 ---
 
-# Month 9 — Deep Learning
+# Month 7 — Deep Learning
 
-### 📚 Theory
+## 🤖 AI / Data
 
 - Neural Networks
-- CNN
+- PyTorch
 
-### 📖 Resources
+## 🔐 Cybersecurity
 
-- PyTorch Docs
+- Malware Analysis
 
-### 🛠 Tools
+## 💻 Software Engineering
+
+- Project Architecture
+- Configuration Management
+
+## 🛠 Tools
 
 - PyTorch
 
-### 💻 Practice
+## 🚀 Capstone
 
-- Train CNN
-
-### 🚀 Capstone
-
-- Malware Classifier
-
-### ✅ Checklist
-
-- [ ] Theory
-- [ ] Resources
-- [ ] Tool
-- [ ] Practice
-- [ ] Capstone
+- Malware Detection Model
 
 ---
 
-# Month 10 — AI Security
+# Month 8 — AI Security
 
-### 📚 Theory
+## 🤖 AI / Data
+
+- CNN
+- Model Training
+
+## 🔐 Cybersecurity
 
 - Adversarial ML
 - Data Poisoning
 
-### 📖 Resources
+## 💻 Software Engineering
 
-- Papers
-- Blogs
+- Testing
+- Logging
 
-### 🛠 Tools
+## 🛠 Tools
 
-- ART
 - Foolbox
+- ART
 
-### 💻 Practice
+## 🚀 Capstone
 
-- Attack ML models
-
-### 🚀 Capstone
-
-- Adversarial Demo
-
-### ✅ Checklist
-
-- [ ] Theory
-- [ ] Resources
-- [ ] Tool
-- [ ] Practice
-- [ ] Capstone
+- Adversarial Attack Demo
 
 ---
 
-# Month 11 — LLM Security
+# Month 9 — LLM Security
 
-### 📚 Theory
+## 🤖 AI / Data
+
+- Transformers
+- Embeddings
+
+## 🔐 Cybersecurity
 
 - Prompt Injection
 - Jailbreak
 
-### 📖 Resources
+## 💻 Software Engineering
 
-- Documentation
-- Research papers
+- API Integration
 
-### 🛠 Tools
+## 🛠 Tools
 
 - Ollama
 - OpenAI API
 
-### 💻 Practice
+## 🚀 Capstone
 
-- Attack & defend prompts
-
-### 🚀 Capstone
-
-- AI Security Lab
-
-### ✅ Checklist
-
-- [ ] Theory
-- [ ] Resources
-- [ ] Tool
-- [ ] Practice
-- [ ] Capstone
+- AI Security Playground
 
 ---
 
-# Month 12 — Final Integration
+# Month 10 — AI SOC
 
-### 💻 Practice
+## 🤖 AI / Data
 
-- Refactor
-- Test
-- Dockerize
-- Deploy
+- Model Optimization
 
-### 🚀 Capstone
+## 🔐 Cybersecurity
 
-- AI-powered Security Operations Center (AI SOC)
+- SIEM
+- Threat Intelligence
 
-### ✅ Checklist
+## 💻 Software Engineering
 
-- [ ] Integration
-- [ ] Documentation
-- [ ] Deployment
-- [ ] Demo
-- [ ] GitHub Release
+- Background Jobs
+- Scheduling
+
+## 🛠 Tools
+
+- Docker Compose
+
+## 🚀 Capstone
+
+- Threat Detection Pipeline
+
+---
+
+# Month 11 — Production
+
+## 🤖 AI / Data
+
+- Model Deployment
+
+## 🔐 Cybersecurity
+
+- Monitoring
+- Alerting
+
+## 💻 Software Engineering
+
+- CI/CD
+- GitHub Actions
+
+## 🛠 Tools
+
+- GitHub Actions
+- Docker
+
+## 🚀 Capstone
+
+- Deploy AI SOC
+
+---
+
+# Month 12 — Polish & Portfolio
+
+## 🤖 AI / Data
+
+- Review
+
+## 🔐 Cybersecurity
+
+- Review
+
+## 💻 Software Engineering
+
+- Refactoring
+- Documentation
+
+## 🛠 Tools
+
+- Markdown
+- GitHub Pages
+
+## 🚀 Capstone
+
+- Final AI-powered Security Operations Center
+- Documentation
+- Demo Video
+- Portfolio Release
+
+---
+
+# Final Deliverables
+
+- ✅ AI-powered Security Operations Center
+- ✅ Practical AI & Machine Learning experience
+- ✅ Cybersecurity fundamentals
+- ✅ Modern Software Engineering workflow
+- ✅ Industry-standard tools
+- ✅ Portfolio-ready GitHub projects

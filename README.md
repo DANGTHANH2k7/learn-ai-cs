@@ -120,8 +120,6 @@ For detailed monthly plans, see **ROADMAP.md**.
 AI-Cyber-Roadmap/
 ├── README.md
 ├── ROADMAP.md
-├── RESOURCES.md
-├── PROGRESS.md
 │
 ├── capstone/
 │   ├── overview.md
